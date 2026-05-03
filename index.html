@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Roaster 🔥</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>GitHub Roaster 🔥</h1>
+    <p class="subtitle">Enter a GitHub username and we'll judge them.</p>
+
+    <div class="input-row">
+      <input type="text" id="username-input" placeholder="e.g. torvalds" />
+      <button id="roast-btn">Roast</button>
+    </div>
+
+    <div id="profile-card" class="hidden">
+      <img id="avatar" src="" alt="avatar" />
+      <div class="profile-info">
+        <h2 id="name"></h2>
+        <p id="bio"></p>
+        <div class="stats">
+          <span id="repos"></span>
+          <span id="followers"></span>
+          <span id="following"></span>
+        </div>
+      </div>
+    </div>
+
+    <div id="roast-box" class="hidden">
+      <p id="roast-text"></p>
+    </div>
+
+    <p id="error-msg" class="hidden">User not found. Did you roast a ghost? 👻</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
